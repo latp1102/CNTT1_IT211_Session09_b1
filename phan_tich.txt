@@ -1,0 +1,4 @@
+vì sao ko dùng System.out.println() trên Production
+- không lưu đc lịch sử log lâu dài
+- không phân lọa được mức độ log
+- không ghi đầy đủ stack trace va metadata chuyên nghiệp
